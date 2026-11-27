@@ -1,4 +1,4 @@
-# Universal Relational Database MCP Server 🚀
+# Universal Relational Database MCP Server 
 
 Servidor universal compatible con el estándar **Model Context Protocol (MCP)** desarrollado en Python y propulsado por **SQLAlchemy 2.0**. Permite a modelos de lenguaje (LLMs) inspeccionar esquemas relacionales, entender relaciones de llaves foráneas para generar `JOINs`, realizar consultas de solo lectura (`SELECT`) y ejecutar mutaciones (`INSERT`, `UPDATE`, `DELETE`) bajo un **flujo estricto de doble confirmación humana (Human-in-the-Loop)**.
 
